@@ -1,6 +1,12 @@
 We meet every two weeks, but we have a room booked every week to break off into smaller meetings.
 
 # Spring 2020
+
+Meetings with Martial Herbert:
+
+* March 6, 1:30 - 3:30, GHC 6111
+* May 1, 2:00 - 4:00, GHC 6111
+
 | Meeting name | Start | End | Room |
 | --- | --- | --- | --- |
 | **PhD Advisory Committee**	| **1/22/2020 11:30 AM**	| **1/22/2020 1:00 PM**| 	**GHC 6501** |
